@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BIOAQUA™ Masque Yeux Collagène – Anti-cernes & Raffermissant</title>
+  <meta name="description" content="Masques pour les yeux au collagène BIOAQUA – hydratant, raffermissant, anti-cernes. Deux couleurs : Or et Vert (algues).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    :root{
+      --brand:#0E9F6E;
+      --brand-dark:#0B7F58;
+      --gold:#B8860B;
+    }
+    body { font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+    .shadow-soft { box-shadow: 0 10px 30px rgba(0,0,0,.08);}
+    .badge { font-size:.75rem; padding:.25rem .5rem; border-radius:.5rem; background:#F1F5F9; }
+    .star::before { content: "★"; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+  <div class="w-full bg-slate-900 text-white text-sm py-2 text-center">-10% avec le code <b>EYES10</b> aujourd'hui</div>
+
+  <!-- Hero - must show img3 and img4 directly -->
+  <section class="relative">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="grid md:grid-cols-2 gap-6 py-10 items-center">
+        <div class="space-y-4">
+          <span class="badge inline-flex items-center gap-2"><span class="text-amber-400">★</span> Top ventes 2025</span>
+          <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+            BIOAQUA™ Masque Yeux au Collagène<br/><span class="text-[color:var(--brand)]">Hydratant · Raffermissant · Anti‑cernes</span>
+          </h1>
+          <p class="text-lg text-slate-600">Réveillez votre regard en 15 minutes grâce à nos patchs hydrogel enrichis en collagène. Deux formules : <b>Or</b> pour l'éclat et <b>Vert (algues)</b> pour l'hydratation.</p>
+          <div class="flex items-end gap-4">
+            <div>
+              <div class="text-3xl font-bold">19,90€ <span class="text-slate-400 line-through text-xl align-top">24,90€</span></div>
+              <div class="text-sm text-slate-500">Boîte de 60 patchs · livraison suivie</div>
+            </div>
+            <a href="#acheter" class="ml-auto inline-block rounded-2xl px-6 py-3 bg-[color:var(--brand)] hover:bg-[color:var(--brand-dark)] text-white font-semibold shadow-soft transition">Acheter maintenant</a>
+          </div>
+          <div class="flex items-center gap-3 text-sm text-slate-600">
+            <span>⭐️⭐️⭐️⭐️⭐️ 4,8/5 (1 294 avis)</span>
+            <span>•</span>
+            <span>Retour 14 jours</span>
+            <span>•</span>
+            <span>Expédition UE</span>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-4">
+          <img src="assets/images/img3.png" alt="BIOAQUA Vert algues - présentation" class="rounded-2xl shadow-soft w-full h-72 object-cover"/>
+          <img src="assets/images/img4.png" alt="BIOAQUA Or - présentation" class="rounded-2xl shadow-soft w-full h-72 object-cover"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="acheter" class="py-8">
+    <div class="mx-auto max-w-7xl px-4 grid lg:grid-cols-2 gap-10">
+      <div class="space-y-4">
+        <div class="rounded-2xl overflow-hidden shadow-soft">
+          <img id="mainImage" src="assets/images/img1.png" alt="BIOAQUA Masque yeux - visuel produit" class="w-full h-[480px] object-cover"/>
+        </div>
+        <div class="grid grid-cols-4 gap-3">
+          <img data-variant="gold" src="assets/images/img2.png" class="thumb cursor-pointer rounded-xl border-2 border-transparent hover:border-[color:var(--gold)] h-28 w-full object-cover" alt="Variante Or">
+          <img data-variant="green" src="assets/images/img1.png" class="thumb cursor-pointer rounded-xl border-2 border-transparent hover:border-[color:var(--brand)] h-28 w-full object-cover" alt="Variante Vert algues">
+          <img data-variant="present-green" src="assets/images/img3.png" class="thumb cursor-pointer rounded-xl border-2 border-transparent hover:border-[color:var(--brand)] h-28 w-full object-cover" alt="Présentation Verte">
+          <img data-variant="present-gold" src="assets/images/img4.png" class="thumb cursor-pointer rounded-xl border-2 border-transparent hover:border-[color:var(--gold)] h-28 w-full object-cover" alt="Présentation Or">
+        </div>
+      </div>
+
+      <div class="rounded-2xl bg-white p-6 shadow-soft">
+        <h2 class="text-2xl font-bold mb-2">Sélectionnez votre couleur</h2>
+        <div class="flex gap-3 mb-4">
+          <button id="btnGreen" class="variant rounded-xl px-4 py-3 border flex-1 items-center justify-center gap-2 hover:border-[color:var(--brand)] data-[active=true]:bg-emerald-50 data-[active=true]:border-[color:var(--brand)]" data-active="true">
+            <div class="flex items-center justify-center gap-2 font-semibold"><span class="inline-block w-3 h-3 rounded-full bg-[color:var(--brand)]"></span> Vert (Algues)</div>
+            <div class="text-xs text-slate-500">Hydratation + apaisement</div>
+          </button>
+          <button id="btnGold" class="variant rounded-xl px-4 py-3 border flex-1 items-center justify-center gap-2 hover:border-[color:var(--gold)] data-[active=true]:bg-amber-50 data-[active=true]:border-[color:var(--gold)]">
+            <div class="flex items-center justify-center gap-2 font-semibold"><span class="inline-block w-3 h-3 rounded-full" style="background:var(--gold)"></span> Or (Éclat)</div>
+            <div class="text-xs text-slate-500">Éclat + lissage</div>
+          </button>
+        </div>
+
+        <div class="bg-slate-50 rounded-xl p-4 mb-4">
+          <div class="flex items-center justify-between">
+            <span class="text-slate-600">Prix</span>
+            <div>
+              <span class="text-2xl font-extrabold">19,90€</span>
+              <span class="text-slate-400 line-through ml-2">24,90€</span>
+            </div>
+          </div>
+          <div class="text-sm text-slate-500 mt-1">Boîte de 60 patchs · TVA incluse · Livraison suivie</div>
+        </div>
+
+        <div class="flex gap-3 mb-4">
+          <div class="flex items-center">
+            <button id="minus" class="px-3 py-2 border rounded-l-lg">-</button>
+            <input id="qty" type="number" value="1" min="1" class="w-12 text-center border-t border-b outline-none">
+            <button id="plus" class="px-3 py-2 border rounded-r-lg">+</button>
+          </div>
+          <button id="add" class="flex-1 rounded-xl px-5 py-3 bg-[color:var(--brand)] hover:bg-[color:var(--brand-dark)] text-white font-semibold shadow-soft transition">Ajouter au panier</button>
+          <button id="buy" class="flex-1 rounded-xl px-5 py-3 bg-black/90 hover:bg-black text-white font-semibold shadow-soft transition">Acheter maintenant</button>
+        </div>
+
+        <ul class="text-sm text-slate-600 space-y-2 mb-4">
+          <li>✅ Testé dermatologiquement</li>
+          <li>✅ Sans parfum ajouté</li>
+          <li>✅ Convient à tous types de peaux</li>
+        </ul>
+
+        <details class="mb-2">
+          <summary class="cursor-pointer font-semibold">Comment l'utiliser</summary>
+          <ol class="list-decimal ml-5 text-slate-600 mt-1 space-y-1">
+            <li>Nettoyez et séchez votre peau.</li>
+            <li>Appliquez un patch sous chaque œil (côté le plus fin vers l'intérieur).</li>
+            <li>Laissez poser 10–15 min, puis retirez et massez l'excédent.</li>
+          </ol>
+        </details>
+        <details class="mb-2">
+          <summary class="cursor-pointer font-semibold">Livraison & retours</summary>
+          <p class="text-slate-600 mt-1">Livraison suivie 5–10 jours ouvrés (UE). Retours sous 14 jours après réception.</p>
+        </details>
+        <details>
+          <summary class="cursor-pointer font-semibold">Ingrédients clés</summary>
+          <p class="text-slate-600 mt-1">Collagène, acide hyaluronique, extrait d'algues (version verte), niacinamide (selon lot). Consultez l'étiquette du produit avant utilisation.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-8">
+    <div class="mx-auto max-w-7xl px-4 grid md:grid-cols-3 gap-4">
+      <div class="rounded-xl p-4 bg-emerald-50">
+        <div class="font-semibold">Hydratation immédiate</div>
+        <div class="text-sm text-slate-600">La version <b>Vert (algues)</b> désaltère la zone fragile du contour de l'œil.</div>
+      </div>
+      <div class="rounded-xl p-4 bg-amber-50">
+        <div class="font-semibold">Éclat & lissage</div>
+        <div class="text-sm text-slate-600">La version <b>Or</b> booste l'éclat pour un regard reposé.</div>
+      </div>
+      <div class="rounded-xl p-4 bg-slate-100">
+        <div class="font-semibold">Résultat en 15 min</div>
+        <div class="text-sm text-slate-600">Effet rafraîchissant visible – parfait avant une sortie.</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="avis" class="py-12">
+    <div class="mx-auto max-w-7xl px-4">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-3xl font-bold">Avis Clients</h2>
+        <div class="text-sm text-slate-600">⭐️⭐️⭐️⭐️⭐️ 4,8/5 basé sur 1 294 avis</div>
+      </div>
+      <div id="reviews" class="grid md:grid-cols-2 gap-6"></div>
+
+      <div class="mt-10 rounded-2xl bg-white p-6 shadow-soft">
+        <h3 class="text-xl font-semibold mb-2">Laisser un avis</h3>
+        <p class="text-sm text-slate-600 mb-4">Ajoutez du texte, une note et <b>vos photos</b> (optionnel). Les avis sont stockés dans votre navigateur (localStorage).</p>
+        <form id="reviewForm" class="grid gap-3 md:grid-cols-2">
+          <input required id="revName" placeholder="Votre prénom" class="border rounded-lg px-3 py-2" />
+          <select id="revRating" class="border rounded-lg px-3 py-2">
+            <option value="5">5 – Excellent</option>
+            <option value="4">4 – Très bien</option>
+            <option value="3">3 – Correct</option>
+            <option value="2">2 – Moyen</option>
+            <option value="1">1 – Mauvais</option>
+          </select>
+          <textarea required id="revText" placeholder="Votre témoignage" class="border rounded-lg px-3 py-2 md:col-span-2"></textarea>
+          <div class="md:col-span-2">
+            <label class="block text-sm font-medium mb-1">Photos (png/jpg, max 3)</label>
+            <input id="revPhotos" type="file" accept="image/*" multiple class="block w-full" />
+            <div id="photoPreview" class="mt-2 flex gap-2"></div>
+          </div>
+          <button class="md:col-span-2 justify-self-start rounded-xl px-5 py-3 bg-black/90 hover:bg-black text-white font-semibold">Publier l'avis</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="py-10 text-sm text-slate-500">
+    <div class="mx-auto max-w-7xl px-4 grid md:grid-cols-3 gap-6">
+      <div>
+        <div class="font-semibold text-slate-700">BIOAQUA™ Store</div>
+        <p>Masques pour les yeux au collagène – Or & Vert (algues). Livraison suivie, retours 14 jours.</p>
+      </div>
+      <div>
+        <div class="font-semibold text-slate-700">Service</div>
+        <ul class="space-y-1">
+          <li>Email : support@bioaqua-shop.example</li>
+          <li>Politique de retour</li>
+          <li>CGV & Mentions légales</li>
+        </ul>
+      </div>
+      <div>
+        <div class="font-semibold text-slate-700">Newsletter</div>
+        <div class="flex mt-2">
+          <input placeholder="Votre email" class="border rounded-l-lg px-3 py-2 w-full"/>
+          <button class="px-4 py-2 bg-[color:var(--brand)] text-white rounded-r-lg">OK</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-8">© 2025 BIOAQUA™ — Tous droits réservés.</div>
+  </footer>
+
+<script>
+// Variant handling
+const mainImage = document.getElementById('mainImage');
+const btnGreen = document.getElementById('btnGreen');
+const btnGold = document.getElementById('btnGold');
+const thumbs = document.querySelectorAll('.thumb');
+
+function setActive(btn, imageSrc){
+  btnGreen.dataset.active = 'false';
+  btnGold.dataset.active = 'false';
+  btn.dataset.active = 'true';
+  mainImage.src = imageSrc;
+}
+
+btnGreen.addEventListener('click', ()=> setActive(btnGreen, 'assets/images/img1.png'));
+btnGold.addEventListener('click', ()=> setActive(btnGold, 'assets/images/img2.png'));
+
+thumbs.forEach(t=> t.addEventListener('click', ()=> { 
+  document.getElementById('mainImage').src = t.getAttribute('src');
+}));
+
+// Qty
+const qtyEl = document.getElementById('qty');
+document.getElementById('minus').onclick = () => qtyEl.value = Math.max(1, parseInt(qtyEl.value||1)-1);
+document.getElementById('plus').onclick = () => qtyEl.value = parseInt(qtyEl.value||1)+1;
+
+// Cart (mock)
+document.getElementById('add').onclick = () => alert('Ajouté au panier ✔️');
+document.getElementById('buy').onclick = () => alert('Redirection vers le paiement… (démo)');
+
+// Reviews
+const seeded = [
+  {name:'Sofia', rating:5, text:'Incroyable ! En 2 semaines, mes cernes ont littéralement disparu. Je mets les patchs verts le matin et or le soir.', photos:[]},
+  {name:'Mila', rating:5, text:'Je dors peu avec mon boulot. Ces patchs ont enlevé toutes mes poches. 15 min et le regard est lumineux.', photos:[]},
+  {name:'Camille', rating:4, text:'Très rafraîchissant et facile à utiliser. Mes cernes bleutées se sont beaucoup atténuées.', photos:[]},
+  {name:'Lina', rating:5, text:'Le combo vert (algues) + or est parfait. Honnêtement, mes cernes ont disparu, je ne mets presque plus d’anti‑cernes.', photos:[]},
+];
+
+const stored = JSON.parse(localStorage.getItem('bioaqua_reviews')||'null');
+let reviews = stored && stored.length ? stored : seeded;
+
+function renderStars(n){ return '⭐️'.repeat(n) + '☆'.repeat(5-n); }
+
+function renderReviews(){
+  const container = document.getElementById('reviews');
+  container.innerHTML = '';
+  reviews.forEach(r=> {
+    const card = document.createElement('div');
+    card.className = 'rounded-2xl bg-white p-5 shadow-soft';
+    card.innerHTML = `
+      <div class="flex items-center justify-between">
+        <div class="font-semibold">${r.name}</div>
+        <div class="text-amber-500">${renderStars(r.rating)}</div>
+      </div>
+      <p class="mt-2 text-slate-700">${r.text}</p>
+      <div class="flex gap-2 mt-3">${(r.photos||[]).map(src=>'<img src="'+src+'" class="h-20 w-20 object-cover rounded-lg"/>').join('')}</div>
+    `;
+    container.appendChild(card);
+  });
+  localStorage.setItem('bioaqua_reviews', JSON.stringify(reviews));
+}
+renderReviews();
+
+// Add review with photos
+const form = document.getElementById('reviewForm');
+const fileEl = document.getElementById('revPhotos');
+const previewEl = document.getElementById('photoPreview');
+let photoData = [];
+
+fileEl.addEventListener('change', (e)=> {
+  photoData = [];
+  previewEl.innerHTML='';
+  const files = Array.from(e.target.files).slice(0,3);
+  files.forEach(f=> {
+    const reader = new FileReader();
+    reader.onload = (ev)=> {
+      photoData.push(ev.target.result);
+      const img = document.createElement('img');
+      img.src = ev.target.result;
+      img.className = 'h-16 w-16 rounded-lg object-cover';
+      previewEl.appendChild(img);
+    };
+    reader.readAsDataURL(f);
+  });
+});
+
+form.addEventListener('submit', (e)=> {
+  e.preventDefault();
+  const name = document.getElementById('revName').value.trim() || 'Client·e';
+  const rating = parseInt(document.getElementById('revRating').value);
+  const text = document.getElementById('revText').value.trim();
+  reviews.unshift({name, rating, text, photos: photoData});
+  renderReviews();
+  form.reset();
+  previewEl.innerHTML='';
+  photoData = [];
+});
+</script>
+</body>
+</html>
